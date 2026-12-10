@@ -1,0 +1,9 @@
+{
+  "install": "(command -v pnpm >/dev/null || npm install -g pnpm@7.28.0) && pnpm install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "pnpm dev --host"
+    }
+  ]
+}
